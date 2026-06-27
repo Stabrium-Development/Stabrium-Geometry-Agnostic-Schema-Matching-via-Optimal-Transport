@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stabrium"
+version = "0.1.0"
+description = "Geometry-agnostic schema matching via optimal transport (reference implementation)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Dyussenov Adambek" }]
+license = { text = "Apache-2.0" }
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+pandas = ["pandas>=1.5"]
+benchmark = ["valentine>=0.1.6", "scipy>=1.9"]
+control = ["torch>=2.0", "obonet>=1.0", "networkx>=3.0", "geoopt>=0.5"]
+drift = ["scipy>=1.9", "sentence-transformers>=2.2"]
+viz = ["matplotlib>=3.6"]
+
+[tool.setuptools]
+packages = ["stabrium"]

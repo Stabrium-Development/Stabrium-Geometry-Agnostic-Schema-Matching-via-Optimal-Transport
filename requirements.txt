@@ -1,0 +1,26 @@
+# ── Core: the reference matcher (stabrium/ package) ──────────────────────────
+numpy>=1.23
+
+# ── Convenience: match-your-own-pair accepts pandas DataFrames ───────────────
+pandas>=1.5
+
+# ── Reproduce the Valentine leaderboard (stabrium_valentine.py) ──────────────
+# Valentine benchmark + the classical baselines (COMA, Jaccard, DistributionBased)
+valentine>=0.1.6
+scipy>=1.9
+
+# ── Reproduce the corrupted-schema blocking ablation (schema_corruptor.py) ───
+# (uses numpy/scipy above; torch only if you run the research matcher variant)
+torch>=2.0
+
+# ── Reproduce the ontology geometry control (hyperbolic_omop_test.py) ────────
+obonet>=1.0
+networkx>=3.0
+geoopt>=0.5
+
+# ── Reproduce the invisible-drift encoder experiment (decisive_encoder_experiment.py) ──
+sentence-transformers>=2.2    # value-side drift_experiment.py needs only numpy+scipy (above)
+# openai>=1.0                 # optional: --encoder openai (also set OPENAI_API_KEY)
+
+# ── Diagnostics / figures (optional) ─────────────────────────────────────────
+matplotlib>=3.6

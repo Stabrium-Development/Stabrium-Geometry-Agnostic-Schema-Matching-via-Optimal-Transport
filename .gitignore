@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+*.csv
+*.sqlite
+*.obo
+hp.obo
+Valentine-datasets/
+results*.csv
+.DS_Store
+valentine/
+
+# experiment run artifacts (figures, arrays, JSON results)
+*.npy
+experiments/*.png
+results*.json
+*_results.json
+valentine_all_results.json
